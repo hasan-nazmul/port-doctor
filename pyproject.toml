@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "port-doctor"
+version = "0.1.5"
+authors = [
+    { name="Nazmul Hasan", email="nh2826239@gmail.com" }
+]
+description = "A robust CLI tool to track, manage, and free up local development ports safely."
+readme = "README.md"
+requires-python = ">=3.7"
+license = "MIT"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+]
+dependencies = [
+    "psutil>=5.9.0",
+]
+
+[project.scripts]
+port-doctor = "port_doctor.main:main"
+pd = "port_doctor.main:main"
